@@ -83,23 +83,33 @@ This project is ideal for demonstrating **full-stack Java web development** usin
 ## 🗂️ Project Structure (High Level)
 
 ```
-coffee-bag
-│── src/main/java
-│   └── com.coffeebag
-│       ├── controller
-│       ├── service
-│       ├── repository
-│       ├── entity
-│       └── configuration
+coffee-baggie
 │
-│── src/main/resources
-│   ├── application.properties
-│   └── static (css, js)
+├── src/main/java/com/xworkz/coffebag
+│   ├── config
+│   │   └── CoffeConfiguration.java
+│   │
+│   ├── controller
+│   │   └── FarmerController.java
+│   │
+│   ├── service
+│   │   ├── FarmerService.java
+│   │   └── impl/FarmerServiceImpl.java
+│   │
+│   ├── repository
+│   │   ├── FarmerRepository.java
+│   │   └── impl/FarmerRepositoryImpl.java
+│   │
+│   ├── entity
+│   │   └── FarmerEntity.java
+│   │
+│   └── dto
+│       └── FarmerRegisterDTO.java
 │
-│── src/main/webapp
-│   └── WEB-INF/views (JSP files)
-│
-│── pom.xml
+└── src/main/webapp
+    ├── register.jsp
+    └── success.jsp
+
 ```
 
 ---
